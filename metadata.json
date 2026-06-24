@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Arsip Surat Puskesmas Boyan Tanjung",
+  "description": "Sistem informasi manajemen surat masuk dan keluar, pengarsipan terenkripsi, notifikasi digital, statistik volume bulanan, dan ekspor PDF untuk Puskesmas Boyan Tanjung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
